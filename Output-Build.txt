@@ -1,0 +1,18 @@
+﻿1>------ Build started: Project: File Processing Progect, Configuration: Debug|AnyCPU ------
+1>D:\File Processing Progect\Form1.cs(7,16,7,21): warning CS8618: Non-nullable field 'Filename' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>D:\File Processing Progect\Form1.cs(7,16,7,21): warning CS8618: Non-nullable field 'myfile' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>D:\File Processing Progect\Form1.cs(7,16,7,21): warning CS8618: Non-nullable field 'sr' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>D:\File Processing Progect\Form1.cs(7,16,7,21): warning CS8618: Non-nullable field 'sw' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>D:\File Processing Progect\Form2.cs(39,38,39,42): error CS0117: 'Help' does not contain a definition for 'Text'
+1>D:\File Processing Progect\Form2.cs(49,48,49,59): error CS0103: The name 'normalBooks' does not exist in the current context
+1>D:\File Processing Progect\Form2.cs(49,65,49,78): error CS1503: Argument 2: cannot convert from 'System.IO.FileMode' to 'System.IO.FileAccess'
+1>D:\File Processing Progect\Form2.cs(49,80,49,95): error CS1503: Argument 3: cannot convert from 'System.IO.FileAccess' to 'int'
+1>D:\File Processing Progect\Form2.cs(55,32,55,45): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\File Processing Progect\Form2.cs(75,40,75,56): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\File Processing Progect\Form2.cs(47,18,47,24): warning CS0219: The variable 'Normal' is assigned but its value is never used
+1>D:\File Processing Progect\Form2.cs(48,18,48,27): warning CS0219: The variable 'Religious' is assigned but its value is never used
+1>D:\File Processing Progect\Form1.cs(80,33,80,46): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\File Processing Progect\Form1.cs(111,30,111,43): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\File Processing Progect\Form1.cs(138,30,138,43): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\File Processing Progect\Form1.cs(157,28,157,41): warning CS8600: Converting null literal or possible null value to non-nullable type.
+========== Build: 0 succeeded, 1 failed, 0 up-to-date, 0 skipped ==========
